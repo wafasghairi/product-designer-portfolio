@@ -140,7 +140,7 @@ function morph(p) {
 
 // Scroll loop
 const nav = $('.nav'), star = $('.star'), links = $$('.nav nav a');
-const spots = [['work', '#work'], ['sketchbook', '#sketchbook'], ['about', '#about'], ['contact', '#contact']].map(([id, h]) => [$('#' + id), links.find(a => a.getAttribute('href') === h)]);
+const spots = [['about', '#about'], ['work', '#work'], ['sketchbook', '#sketchbook'], ['contact', '#contact']].map(([id, h]) => [$('#' + id), links.find(a => a.getAttribute('href') === h)]);
 let ly = 0, queued = false;
 function onScroll() {
   queued = false; const y = scrollY, vh = innerHeight;
