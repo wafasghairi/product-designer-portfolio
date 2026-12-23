@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feryel Ben Hassine, product design student</title>
+<meta name="description" content="Portfolio of Feryel Ben Hassine, product design student at the Higher Institute of Fine Arts of Sousse. Looking for an internship from January 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Playfair:opsz,wght@5..1200,300..900&family=Reenie+Beanie&family=Schibsted+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="nav">
+  <a href="#top" class="nav-name">Feryel Ben Hassine</a>
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#sketchbook">Sketchbook</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="lang">FR</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <h1><span>Feryel</span> <span>Ben Hassine</span></h1>
+  <div class="hero-text">
+    <p>Product design student in Sousse. I start with a pencil and finish with something you can hold.</p>
+    <a class="button" href="#contact">Internship from January 2027</a>
+  </div>
+  <p class="hand hint" aria-hidden="true">go on, pick one up</p>
+  <div class="shelf" id="shelf">
+    <svg class="shelf-line" aria-hidden="true"><path/></svg>
+    <a class="obj" data-h="250" href="#models" aria-label="Cardboard chair, see the models"><img src="assets/cut-chair.webp" width="339" height="377" alt=""></a>
+    <a class="obj" data-h="172" href="#athar" aria-label="Athar leather bag, see the project"><img src="assets/cut-bag.webp" width="295" height="222" alt=""></a>
+    <a class="obj small-off" data-h="172" href="#sketchbook" aria-label="Heel drawing, see the sketchbook"><img src="assets/cut-shoe.webp" width="369" height="387" alt=""></a>
+    <a class="obj" data-h="225" href="#sink" aria-label="Eco Sink, see the project"><img src="assets/cut-sink.webp" width="388" height="383" alt=""></a>
+    <a class="obj small-off" data-h="205" href="#cad" aria-label="Desk fan, see the 3D models"><img src="assets/cut-fan.webp" width="106" height="239" alt=""></a>
+    <a class="obj" data-h="245" href="#corner" aria-label="Coffee Corner, see the project"><img src="assets/cut-corner.webp" width="284" height="312" alt=""></a>
+    <a class="obj small-off" data-h="165" href="#models" aria-label="Medina relief in cardboard, see the models"><img src="assets/cut-medina.webp" width="224" height="229" alt=""></a>
+  </div>
+</section>
+
+<div id="work"></div>
+
+<!-- ATHAR: bag unfolds into jacket while scrolling -->
+<section class="athar" id="athar" aria-labelledby="athar-t">
+  <div class="stage">
+    <p class="athar-ar" lang="ar" dir="rtl" aria-hidden="true">أثر</p>
+    <div class="athar-head">
+      <h2 id="athar-t">Athar</h2>
+      <p>Convertible jacket and bag, latest project</p>
+    </div>
+    <div class="morph" role="img" aria-label="A red leather bag that unfolds into a sleeveless jacket">
+      <img class="m-bag" src="assets/cut-bag.webp" width="295" height="222" alt="">
+      <div class="m-jacket">
+        <div class="m-low"><img src="assets/cut-jacket.webp" width="389" height="538" alt=""><i></i></div>
+        <img class="m-up" src="assets/cut-jacket.webp" width="389" height="538" alt="">
+      </div>
+    </div>
+    <div class="says" aria-hidden="true">
+      <p>It’s a bag.</p>
+      <p>Undo the snaps.</p>
+      <p>It’s a jacket.</p>
+    </div>
+  </div>
+</section>
+
+<section class="athar-more">
+  <svg class="thread" data-p="1.02,0 .8,.05 .56,.03 .5,.1 .57,.14 .6,.08 .5,.07 .1,.2 -.02,.34" aria-hidden="true"><path/></svg>
+  <div class="athar-text">
+    <p class="lead">Athar means “trace”. The project brings Tunisian leatherwork into industrial design: a familiar Medina craft, turned into a bag that unfolds into a jacket you can wear.</p>
+    <p>Arabic calligraphy is cut by hand into the leather, so the letters stay visible whether you carry the piece or put it on.</p>
+  </div>
+  <div class="scrap" data-gallery>
+    <figure class="s1"><img src="assets/athar-poster.webp" width="480" height="640" loading="lazy" alt="Watercolour poster for Athar: two women wearing the jacket, with the bag in front"><figcaption>Watercolour poster</figcaption></figure>
+    <figure class="s2"><img src="assets/athar-sheet.webp" width="600" height="800" loading="lazy" alt="Sheet of drawings showing the jacket, trousers, bag and folding steps"><figcaption>First drawings of the piece</figcaption></figure>
+    <figure class="s3"><img src="assets/athar-tools.webp" width="960" height="720" loading="lazy" alt="Thread, zips, snaps and leather samples laid out on a table"><figcaption>Thread, zips, snaps and leather samples</figcaption></figure>
+    <figure class="s4"><img src="assets/athar-fabric.webp" width="640" height="480" loading="lazy" alt="Prototype sewn in flowered fabric"><figcaption>Fabric prototype, to test the fold</figcaption></figure>
+    <figure class="s5"><img src="assets/athar-letters.webp" width="800" height="600" loading="lazy" alt="Letters cut out of red leather on marble"><figcaption>Letters cut from the leather</figcaption></figure>
+    <figure class="s6"><img src="assets/athar-sewing.webp" width="640" height="480" loading="lazy" alt="Red leather panels being joined on a cutting mat"><figcaption>Joining the panels</figcaption></figure>
+  </div>
+  <div class="worn" data-gallery>
+    <figure><img src="assets/worn-back.webp" width="960" height="720" loading="lazy" alt="The jacket seen from behind, with calligraphy across the back"><figcaption>Worn as a jacket, from the back</figcaption></figure>
+    <figure><img src="assets/worn-side.webp" width="720" height="960" loading="lazy" alt="The jacket worn at the project presentation"><figcaption>At the project presentation</figcaption></figure>
+    <figure><img src="assets/athar-stone.webp" width="720" height="960" loading="lazy" alt="The red bag on a stone wall in front of white oleander"><figcaption>Folded back into a bag</figcaption></figure>
+    <figure><img src="assets/worn-chain.webp" width="630" height="1120" loading="lazy" alt="The bag worn on a gold chain"><figcaption>Carried on its chain</figcaption></figure>
+  </div>
+</section>
+
+<!-- ECO SINK -->
+<section class="sink" id="sink" aria-labelledby="sink-t">
+  <svg class="thread" data-p="-.02,.02 .2,.0 .42,.1 .47,.24 .4,.27 .38,.18 .6,.08 1.02,.14" aria-hidden="true"><path/></svg>
+  <div class="sink-top">
+    <div>
+      <h2 id="sink-t">Eco Sink</h2>
+      <p class="sub">Second-year project</p>
+      <p class="lead">A sink that recovers its water so it can be used again. I designed and built the mould, cast the basins in it, then finished the full unit.</p>
+    </div>
+    <img class="sink-cut" src="assets/cut-sink.webp" width="388" height="383" alt="Model of the Eco Sink: three basins over an open cabinet">
+  </div>
+  <ol class="strip" data-gallery data-drag tabindex="0" aria-label="How the Eco Sink was made">
+    <li><figure><img src="assets/sink-model.webp" width="470" height="300" loading="lazy" alt="Small grey cardboard model of the sink"><figcaption>Preliminary model</figcaption></figure></li>
+    <li><figure><img src="assets/sink-boxes.webp" width="800" height="600" loading="lazy" alt="Three open boxes that shape the basins"><figcaption>Shapes for the three basins</figcaption></figure></li>
+    <li><figure><img src="assets/sink-mould.webp" width="800" height="600" loading="lazy" alt="Finished mould with three basins"><figcaption>The mould</figcaption></figure></li>
+    <li><figure><img src="assets/sink-cast.webp" width="1120" height="504" loading="lazy" alt="Hands holding weights in the basins during casting"><figcaption>Casting, everything held down by hand</figcaption></figure></li>
+    <li><figure><img src="assets/sink-raw.webp" width="960" height="720" loading="lazy" alt="White cast sink out of its mould"><figcaption>Out of the mould</figcaption></figure></li>
+    <li><figure><img src="assets/sink-final.webp" width="1120" height="840" loading="lazy" alt="Finished white unit with a green recycling tank under the sink"><figcaption>Finished unit, recycling tank below</figcaption></figure></li>
+  </ol>
+</section>
+
+<!-- COFFEE CORNER -->
+<section class="corner" id="corner" aria-labelledby="corner-t">
+  <div class="compare" id="compare">
+    <img src="assets/stage-1.webp" width="680" height="745" loading="lazy" alt="Pencil sketch of the Coffee Corner">
+    <img src="assets/stage-2.webp" width="680" height="745" loading="lazy" alt="The same shape as a white model">
+    <img src="assets/stage-3.webp" width="680" height="745" loading="lazy" alt="The finished Coffee Corner, painted brown and filled">
+    <i class="edge" aria-hidden="true"></i>
+    <input type="range" min="0" max="100" value="27" step="any" aria-label="Slide from sketch to finished piece">
+  </div>
+  <div class="corner-text">
+    <h2 id="corner-t">Coffee Corner</h2>
+    <p class="sub">First project</p>
+    <p class="lead">A coffee station in one curved shape: a shelf for cups, a round niche for the machine, a drawer for capsules.</p>
+    <p class="hand">slide the picture</p>
+    <div class="steps" role="group" aria-label="Stage">
+      <button type="button" data-v="0">Sketch</button>
+      <button type="button" data-v="50">White model</button>
+      <button type="button" data-v="100">Finished</button>
+    </div>
+    <div class="corner-thumbs" data-gallery>
+      <figure><img src="assets/corner-sketches.webp" width="1280" height="960" loading="lazy" alt="Page of eight shape studies in a sketchbook"><figcaption>Looking for the shape</figcaption></figure>
+      <figure><img src="assets/corner-frame.webp" width="720" height="960" loading="lazy" alt="White outline of the model held in one hand"><figcaption>Building the outline</figcaption></figure>
+      <figure><img src="assets/corner-open.webp" width="1120" height="840" loading="lazy" alt="Finished piece with the capsule drawer open"><figcaption>Capsule drawer open</figcaption></figure>
+      <figure><img src="assets/corner-wall.webp" width="1120" height="840" loading="lazy" alt="Finished piece under its sketch and colour drawing"><figcaption>The piece with its drawings</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MODELS -->
+<section class="models" id="models" aria-labelledby="models-t">
+  <svg class="thread" data-p="1.02,.01 .86,.03 .7,.0 .62,.05 .69,.1 .75,.05 .6,.01 .48,.1" aria-hidden="true"><path/></svg>
+  <h2 id="models-t">Models and prototypes</h2>
+  <div class="model-grid" data-gallery>
+    <figure class="g1"><img src="assets/medina-model.webp" width="720" height="960" loading="lazy" alt="Medina relief made of stacked cardboard layers"><figcaption>A medina, layer by layer in cardboard</figcaption></figure>
+    <figure class="g2"><img src="assets/medina-layer.webp" width="720" height="960" loading="lazy" alt="One cut layer of domes and stairs held in a hand"><figcaption>One layer</figcaption></figure>
+    <figure class="g3"><img src="assets/medina-drawing.webp" width="800" height="600" loading="lazy" alt="The medina as a drawing next to the finished relief"><figcaption>Drawing and relief</figcaption></figure>
+    <figure class="g4"><img src="assets/chair-angle.webp" width="800" height="600" loading="lazy" alt="Cardboard chair model seen at an angle"><figcaption>Chair, cardboard model</figcaption></figure>
+    <figure class="g5"><img src="assets/lamp-lit.webp" width="720" height="960" loading="lazy" alt="Folded lamp throwing rays of light on a table"><figcaption>Folded lamp, lit</figcaption></figure>
+    <figure class="g6"><img src="assets/shelf.webp" width="1280" height="960" loading="lazy" alt="Model of two curved shelves joined by a desk"><figcaption>Curved shelving with a desk between</figcaption></figure>
+  </div>
+</section>
+
+<!-- SKETCHBOOK -->
+<section class="sketch" id="sketchbook" aria-labelledby="sketch-t">
+  <h2 id="sketch-t">Sketchbook</h2>
+  <div class="rope" data-gallery data-drag tabindex="0" aria-label="Sketches hanging on a thread, scroll sideways">
+    <div class="rope-in">
+      <svg class="rope-line" aria-hidden="true"><path/></svg>
+      <figure><img src="assets/vespa.webp" width="1280" height="960" loading="lazy" alt="Pencil drawing of a Vespa"><figcaption>Scooter, pencil</figcaption></figure>
+      <figure><img src="assets/coral-orange.webp" width="960" height="720" loading="lazy" alt="Ink studies of coral with orange accents"><figcaption>Marine life, ink and colour</figcaption></figure>
+      <figure><img src="assets/heel.webp" width="960" height="1280" loading="lazy" alt="Pencil drawing of a block-heel shoe"><figcaption>Heel, pencil</figcaption></figure>
+      <figure><img src="assets/pendants.webp" width="960" height="720" loading="lazy" alt="Coloured drawings of pendant lamps"><figcaption>Pendant lamps</figcaption></figure>
+      <figure><img src="assets/drill.webp" width="960" height="720" loading="lazy" alt="Pencil drawing of a cordless drill"><figcaption>Cordless drill</figcaption></figure>
+      <figure><img src="assets/gouache.webp" width="840" height="1120" loading="lazy" alt="Painting of a man looking out from a balcony, in oranges and browns"><figcaption>Balcony, painting</figcaption></figure>
+      <figure><img src="assets/watch.webp" width="800" height="600" loading="lazy" alt="Construction drawing of a smartwatch in red pen"><figcaption>Watch, construction lines</figcaption></figure>
+      <figure><img src="assets/lamps.webp" width="800" height="600" loading="lazy" alt="Page of small lamp shape studies"><figcaption>Lamp shapes</figcaption></figure>
+      <figure><img src="assets/coral-ink.webp" width="960" height="720" loading="lazy" alt="Two ink drawings of coral"><figcaption>Coral, ink</figcaption></figure>
+      <figure><img src="assets/bottles.webp" width="640" height="480" loading="lazy" alt="Studies of plastic bottles from several angles"><figcaption>Bottles from every side</figcaption></figure>
+      <figure><img src="assets/headphones.webp" width="1120" height="840" loading="lazy" alt="Pencil drawings of headphones"><figcaption>Headphones</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CAD -->
+<section class="cad" id="cad" aria-labelledby="cad-t">
+  <div class="cad-head">
+    <h2 id="cad-t">3ds Max and AutoCAD</h2>
+    <p>Move across a model, or pick a side, to see it all the way round.</p>
+  </div>
+  <div class="cad-grid">
+    <div class="view" data-m="tub" data-n="Tub armchair"></div>
+    <div class="view" data-m="lounge" data-n="Round lounge chair"></div>
+    <div class="view" data-m="fan" data-n="Desk fan"></div>
+    <div class="view" data-m="mattress" data-n="Tufted mattress"></div>
+  </div>
+  <div class="sheet" data-gallery>
+    <figure><img src="assets/autocad.webp" width="670" height="472" loading="lazy" alt="AutoCAD sheet with views, sections and cutting list of the Athar bag"><figcaption>Athar bag: views, sections and cutting list</figcaption></figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="about-t">
+  <img class="portrait" src="assets/portrait.webp" width="840" height="919" loading="lazy" alt="Portrait of Feryel Ben Hassine">
+  <div class="about-text">
+    <h2 id="about-t">Who I am</h2>
+    <p class="lead">I’m in my third year of product design at the Higher Institute of Fine Arts of Sousse. My strength is the hands-on part: exploring materials, refining a form, and turning a concept into a prototype that stands up.</p>
+    <dl>
+      <div><dt>Design</dt><dd>Concept development, sketching and technical drawing, 3D modelling, prototypes and scale models, user-centred design</dd></div>
+      <div><dt>Software</dt><dd>AutoCAD, 3ds Max</dd></div>
+      <div><dt>Making</dt><dd>Materials and manufacturing processes, colour, form and composition</dd></div>
+      <div><dt>Education</dt><dd>Bachelor’s in product design, Higher Institute of Fine Arts of Sousse, graduating in 2027</dd></div>
+      <div><dt>Work</dt><dd>Sales assistant at IceLand, summers 2020 to 2026: advising customers, displays and stock</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English (B2), French (A1–A2)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="contact-t">
+  <svg class="star" viewBox="0 0 200 200" aria-hidden="true"><path d="M104 6 L124 72 L194 66 L139 108 L166 178 L103 137 L45 184 L64 112 L6 74 L77 70 Z"/></svg>
+  <h2 id="contact-t">Let’s connect</h2>
+  <p class="lead">I’m looking for a three-month internship in product or industrial design, starting January 2027.</p>
+  <div class="contact-links">
+    <a class="mail" href="mailto:feryeel88@gmail.com">feryeel88@gmail.com</a>
+    <button type="button" id="copy">Copy email</button>
+    <a href="tel:+21628747952">+216 28 747 952</a>
+  </div>
+</section>
+</main>
+
+<dialog id="box" aria-label="Image viewer">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="box-bar">
+    <button type="button" data-go="-1">Previous</button>
+    <button type="button" data-go="1">Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+<script src="lang.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
